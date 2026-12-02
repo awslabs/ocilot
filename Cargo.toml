@@ -57,7 +57,7 @@ clap = { version = "4", features = ["derive"] }
 futures = "0.3"
 home = "0.5"
 indicatif = { version = "0.18", optional = true }
-jiff = { version = "1.0", features = ["serde"] }
+jiff = { version = "1.1", features = ["serde"] }
 keyring = "4.2"
 reqwest = {
   version = "0.13",
